@@ -15,3 +15,20 @@ export const deliveryOptions = [
     priceCents: 999,
   },
 ];
+
+export function getDeliveryOption(deliveryOptionId) {
+  let deliveryOption;
+
+  deliveryOptions.forEach((option) => {
+    if (option.id === deliveryOptionId) {
+      deliveryOption = option;
+    }
+  });
+
+  if (!deliveryOption) {
+    console.error("Delivery option not found:", deliveryOptionId);
+    return;
+  }
+
+  return deliveryOption || deliveryOptions[0]; // Return the first option as a default if not found
+}
