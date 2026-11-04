@@ -52,7 +52,7 @@ export function addToCart(productId) {
       productId,
       // quantity: 1,
       quantity,
-      deliveryOptionId: "1 ",
+      deliveryOptionId: "1",
     });
   }
 
