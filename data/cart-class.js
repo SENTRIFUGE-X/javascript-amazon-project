@@ -131,7 +131,7 @@ class Cart {
 // const cart = Cart("cart-oop");
 // const businessCart = Cart("cart-business");
 
-const cart = new Cart("cart-oop");
+export const cart = new Cart("cart-oop");
 const businessCart = new Cart("cart-business");
 
 console.log(cart);
